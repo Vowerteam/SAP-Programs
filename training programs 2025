@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your SAP Training & Career Services Guide</title>
+<style>
+  @media only screen and (max-width: 600px) {
+    .mobile-padding { padding: 15px !important; }
+    .mobile-text { font-size: 16px !important; }
+    .header-logo { width: 100px !important; }
+  }
+</style>
+</head>
+<body style="margin:0; padding:0; font-family: Arial, sans-serif; background-color:#ffffff; color:#333333;">
+
+<!-- HEADER -->
+<table width="100%" bgcolor="#25BEBD" cellpadding="0" cellspacing="0" border="0">
+  <tr>
+    <td style="padding: 20px; text-align: center;">
+      <a href="https://www.vower.io" target="_blank">
+        <img src="https://static.wixstatic.com/media/7c48a7_8e0e5c0a5d1c4e5f9a8b8c8d8e8f8g8h~mv2.png" alt="Vower Logo" class="header-logo" width="150" style="display: block; margin: 0 auto; border: 0;">
+      </a>
+      <h1 style="color:#ffffff; font-size:28px; margin:15px 0 5px 0; font-weight:bold;">Your SAP Training & Career Services Guide</h1>
+      <p style="color:#ffffff; font-size:16px; margin:0;">Skills-First Hiring for High-Paying SAP Careers</p>
+    </td>
+  </tr>
+</table>
+
+<!-- MAIN CONTENT -->
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width: 650px; margin: 0 auto;">
+  
+  <!-- WELCOME MESSAGE -->
+  <tr>
+    <td class="mobile-padding" style="padding: 30px 25px;">
+      <p style="font-size:16px; margin-bottom:15px;">Hi {{First Name}},</p>
+      
+      <p style="font-size:16px; margin-bottom:20px;">Thank you for your interest in registering for the <strong>SAP S/4HANA Training & Bootcamp</strong>.</p>
+      
+      <p style="font-size:16px; margin-bottom:20px;">My name is Rejoice Jones, founder of Vower. We are proud to offer SAP Training, SAP Learning Access, and Job Placement Support.</p>
+
+      <p style="font-size:16px; margin-bottom:20px;">We specialize in <strong>Skills-First hiring</strong> and offer a unique opportunity to become SAP certified and connect with high-paying/demand jobs in the tech industry.</p>
+      
+      <div style="text-align:center; margin: 25px 0; background:#f9f9f9; padding:15px; border-radius:8px;">
+        <p style="font-size:14px; margin:0;">
+          📺 <a href="[INSERT_BBC_LINK]" target="_blank" style="color:#48006D; text-decoration:none; font-weight:bold;">See our SAP BBC cover story HERE</a> | 
+          🎙️ <a href="[INSERT_PODCAST_LINK]" target="_blank" style="color:#48006D; text-decoration:none; font-weight:bold;">Listen to our SAP Learning Insights Podcast feature HERE</a>
+        </p>
+      </div>
+
+      <p style="font-size:16px; margin-bottom:15px;">Learn more about SAP and why Enterprise Resource Planning careers and skill sets are in high demand:</p>
+      <ul style="font-size:15px; line-height:2; padding-left:20px;">
+        <li><a href="[INSERT_WHAT_IS_SAP_LINK]" target="_blank" style="color:#48006D; text-decoration:none; font-weight:bold;">What is SAP?</a></li>
+        <li><a href="[INSERT_SAP_INFLUENCE_LINK]" target="_blank" style="color:#48006D; text-decoration:none; font-weight:bold;">SAP's Influence in the World</a></li>
+        <li><a href="[INSERT_ENTRY_JOBS_LINK]" target="_blank" style="color:#48006D; text-decoration:none; font-weight:bold;">Entry Level SAP/ERP Jobs (U.S.) - LinkedIn</a></li>
+        <li><a href="[INSERT_SAP_CAREERS_LINK]" target="_blank" style="color:#48006D; text-decoration:none; font-weight:bold;">SAP Careers</a></li>
+        <li><a href="[INSERT_INDUSTRIES_LINK]" target="_blank" style="color:#48006D; text-decoration:none; font-weight:bold;">All Careers/Industries That Use SAP</a></li>
+      </ul>
+    </td>
+  </tr>
+
+  <!-- DIVIDER -->
+  <tr>
+    <td style="padding: 0 25px;">
+      <div style="border-top: 3px solid #25BEBD; margin: 20px 0;"></div>
+    </td>
+  </tr>
+
+  <!-- PROGRAMS HEADER -->
+  <tr>
+    <td class="mobile-padding" style="padding: 25px; background-color:#f9f9f9;">
+      <h2 style="color:#48006D; font-size:22px; margin-bottom:20px; text-align:center;">Vower Career & Learning Services - Next Steps</h2>
+    </td>
+  </tr>
+
+  <!-- OPTION 1: S/4HANA TRAINING BOOTCAMP -->
+  <tr>
+    <td class="mobile-padding" style="padding: 25px;">
+      <div style="background:#ffffff; border:3px solid #48006D; border-radius:10px; padding:25px;">
+        <div style="background:#E4BE20; color:#000000; padding:8px 15px; border-radius:20px; display:inline-block; font-size:13px; font-weight:bold; margin-bottom:15px;">🔥 HOLIDAY SALE - 50% OFF</div>
+        
+        <h3 style="color:#48006D; font-size:20px; margin:0 0 15px 0;">S/4HANA Training Bootcamp</h3>
+        
+        <p style="font-size:28px; margin:10px 0 20px 0; color:#48006D; font-weight:bold;">
+          <span style="text-decoration:line-through; color:#999; font-size:20px;">$1,500</span> 
+          <span style="color:#25BEBD;">$750</span>
+        </p>
+
+        <p style="font-size:15px; font-weight:bold; margin-bottom:15px;">What's Included:</p>
+        <ul style="font-size:15px; line-height:1.8; padding-left:20px; color:#333;">
+          <li>4 weeks Instructor training (practice quizzes, access to video recording, study sessions, & more)</li>
+          <li>2 Proctored Practice Exams</li>
+          <li>Includes SAP Student Learning Access (12 months)</li>
+          <li>Live Training</li>
+          <li>SAP Practice Systems</li>
+          <li>2 Certification vouchers included (over $400 value)</li>
+          <li>Vower guided certification career planning & SAP Student Learning access technical support</li>
+        </ul>
+
+        <div style="text-align:center; margin-top:20px;">
+          <a href="[INSERT_BOOTCAMP_LINK]" target="_blank" style="background-color:#48006D; color:#ffffff; padding:12px 30px; text-decoration:none; font-weight:bold; display:inline-block; border-radius:6px; font-size:16px;">Register for Bootcamp →</a>
+        </div>
+      </div>
+    </td>
+  </tr>
+
+  <!-- OPTION 2: ASYNCHRONOUS LEARNING -->
+  <tr>
+    <td class="mobile-padding" style="padding: 25px; background-color:#f9f9f9;">
+      <div style="background:#ffffff; border:3px solid #48006D; border-radius:10px; padding:25px;">
+        <div style="background:#E4BE20; color:#000000; padding:8px 15px; border-radius:20px; display:inline-block; font-size:13px; font-weight:bold; margin-bottom:15px;">🔥 HOLIDAY SALE - 50% OFF</div>
+        
+        <h3 style="color:#48006D; font-size:20px; margin:0 0 15px 0;">Asynchronous Learning Option</h3>
+        
+        <p style="font-size:28px; margin:10px 0 20px 0; color:#48006D; font-weight:bold;">
+          <span style="text-decoration:line-through; color:#999; font-size:20px;">$600</span> 
+          <span style="color:#25BEBD;">$300</span>
+        </p>
+
+        <p style="font-size:15px; font-weight:bold; margin-bottom:15px;">What's Included:</p>
+        <ul style="font-size:15px; line-height:1.8; padding-left:20px; color:#333;">
+          <li>4 weeks Instructor training (practice quizzes, access to video recording, study sessions, & more)</li>
+          <li>2 Proctored Practice Exams</li>
+          <li>Includes SAP Student Learning Access (12 months)</li>
+          <li>Live Training</li>
+          <li>SAP Practice Systems</li>
+          <li>2 Certification vouchers included (over $400 value)</li>
+          <li>Vower guided certification career planning & SAP Student Learning access technical support</li>
+        </ul>
+
+        <div style="text-align:center; margin-top:20px;">
+          <a href="[INSERT_ASYNC_LINK]" target="_blank" style="background-color:#48006D; color:#ffffff; padding:12px 30px; text-decoration:none; font-weight:bold; display:inline-block; border-radius:6px; font-size:16px;">Register for Async Learning →</a>
+        </div>
+      </div>
+    </td>
+  </tr>
+
+  <!-- OPTION 3: SAP STUDENT LEARNING ACCESS -->
+  <tr>
+    <td class="mobile-padding" style="padding: 25px;">
+      <div style="background:#ffffff; border:3px solid #48006D; border-radius:10px; padding:25px;">
+        <div style="background:#E4BE20; color:#000000; padding:8px 15px; border-radius:20px; display:inline-block; font-size:13px; font-weight:bold; margin-bottom:15px;">🔥 HOLIDAY SALE - 75% OFF</div>
+        
+        <h3 style="color:#48006D; font-size:20px; margin:0 0 15px 0;">SAP Student Learning Access</h3>
+        
+        <p style="font-size:28px; margin:10px 0 20px 0; color:#48006D; font-weight:bold;">
+          <span style="text-decoration:line-through; color:#999; font-size:20px;">$600</span> 
+          <span style="color:#25BEBD;">$150</span>
+          <span style="font-size:14px; color:#666; display:block; margin-top:5px;">Limited Time Holiday Sale</span>
+        </p>
+
+        <p style="font-size:15px; font-weight:bold; margin-bottom:15px;">What's Included:</p>
+        <ul style="font-size:15px; line-height:1.8; padding-left:20px; color:#333;">
+          <li>2 Proctored Practice Exams</li>
+          <li>Includes SAP Student Learning Access (12 months)</li>
+          <li>Live Training</li>
+          <li>SAP Practice Systems</li>
+          <li>2 Certification vouchers included (over $400 value)</li>
+          <li>Vower guided certification career planning & SAP Student Learning access technical support</li>
+        </ul>
+
+        <div style="text-align:center; margin-top:20px;">
+          <a href="[INSERT_ACCESS_LINK]" target="_blank" style="background-color:#48006D; color:#ffffff; padding:12px 30px; text-decoration:none; font-weight:bold; display:inline-block; border-radius:6px; font-size:16px;">Get SAP Access →</a>
+        </div>
+      </div>
+    </td>
+  </tr>
+
+  <!-- OPTION 4: JOB PLACEMENT GROUP -->
+  <tr>
+    <td class="mobile-padding" style="padding: 25px; background-color:#fff9e6;">
+      <div style="background:#ffffff; border:3px solid #25BEBD; border-radius:10px; padding:25px;">
+        <h3 style="color:#48006D; font-size:20px; margin:0 0 15px 0;">💼 Vower Job Placement Group</h3>
+        
+        <p style="font-size:28px; margin:10px 0 20px 0; color:#48006D; font-weight:bold;">$150/month</p>
+
+        <p style="font-size:15px; font-weight:bold; margin-bottom:15px;">What's Included:</p>
+        <ul style="font-size:15px; line-height:1.8; padding-left:20px; color:#333;">
+          <li><strong>Individualized Resume & LinkedIn Profile Optimization</strong> - Professional formatting and keyword optimization tailored for your target roles</li>
+          <li><strong>Recruiter Hotlist Placement</strong> - Active distribution of your profile to recruiting partners</li>
+          <li><strong>Personalized Interview Preparation & Coaching</strong> - Mock interviews and industry-specific question preparation</li>
+          <li><strong>Individualized Job Alerts</strong> - Targeted job notifications based on your preferred industries and career goals</li>
+          <li><strong>Individualized Job Board</strong> - Systematic & job application board; Curated job opportunities matched to your specific skills and career goals. Weekly accountability</li>
+          <li><strong>Individualized Salary Negotiation Support</strong> - Guidance on market rates and offer negotiation strategies</li>
+          <li><strong>Ongoing Career Mentorship/Counseling</strong> - Monthly check-ins and career advancement planning</li>
+          <li><strong>Contract & Full-Time Opportunities</strong> - Placement support for both employment types</li>
+          <li><strong>Career Workshops</strong> - Connect with Hiring Managers, Recruiters, Experts, and graduates at top companies, firms, and organizations hiring now</li>
+        </ul>
+
+        <div style="text-align:center; margin-top:20px;">
+          <a href="[INSERT_JPP_LINK]" target="_blank" style="background-color:#25BEBD; color:#ffffff; padding:12px 30px; text-decoration:none; font-weight:bold; display:inline-block; border-radius:6px; font-size:16px;">Join Job Placement Group →</a>
+        </div>
+      </div>
+    </td>
+  </tr>
+
+  <!-- FREE PRE-LEARNING -->
+  <tr>
+    <td class="mobile-padding" style="padding: 25px; background-color:#f0f8ff;">
+      <h2 style="color:#48006D; font-size:20px; margin-bottom:20px;">🎓 Free Pre Learning: Exploring SAP Cloud ERP</h2>
+      
+      <p style="font-size:15px; margin-bottom:15px;">Get started with free SAP learning today! Follow these steps:</p>
+      
+      <ol style="font-size:15px; line-height:2; padding-left:25px; color:#333;">
+        <li><strong>First:</strong> <a href="[INSERT_FREE_SAP_LINK]" target="_blank" style="color:#48006D; text-decoration:none; font-weight:bold;">Register Free SAP Account</a></li>
+        <li><strong>Second:</strong> Choose <strong>Vower</strong> as "University/Company"</li>
+        <li><strong>Third Step:</strong> Screenshot Registration with Vower chosen</li>
+        <li><strong>Fourth Step:</strong> Email <a href="mailto:info@vower.org" style="color:#48006D; text-decoration:none; font-weight:bold;">info@vower.org</a> with screen shot for access</li>
+      </ol>
+    </td>
+  </tr>
+
+  <!-- INTERNSHIP EXCHANGE PROGRAM -->
+  <tr>
+    <td class="mobile-padding" style="padding: 25px;">
+      <div style="background:#f0f8ff; border:3px solid #25BEBD; border-radius:10px; padding:25px;">
+        <h3 style="color:#48006D; font-size:20px; margin:0 0 15px 0; text-align:center;">💡 Can't Afford Training?</h3>
+        <p style="font-size:18px; margin:0 0 20px 0; text-align:center; font-weight:bold;">Apply for our Internship Exchange Program</p>
+        
+        <p style="font-size:15px; color:#333; margin:0 0 20px 0;">This program offers qualified candidates the opportunity to access SAP training, certification support, and job placement services through an internship arrangement with Vower. Gain hands-on experience while building your SAP skills and career!</p>
+        
+        <div style="text-align:center;">
+          <a href="[INSERT_INTERNSHIP_LINK]" target="_blank" style="background-color:#25BEBD; color:#ffffff; padding:15px 30px; text-decoration:none; font-weight:bold; display:inline-block; border-radius:6px; font-size:16px;">Apply for Internship Exchange →</a>
+        </div>
+        <p style="font-size:13px; color:#999; margin:15px 0 0 0; text-align:center;"><em>⚠️ Limited spots available</em></p>
+      </div>
+    </td>
+  </tr>
+
+  <!-- PAYMENT METHODS -->
+  <tr>
+    <td style="background-color:#f9f9f9; padding: 0;">
+      <table width="100%" cellpadding="25" cellspacing="0" border="0">
+        <tr>
+          <td>
+            <h2 style="color:#48006D; font-size:20px; margin-bottom:20px;">💳 Payment Methods:</h2>
+            
+            <ol style="font-size:15px; line-height:2; padding-left:25px; color:#333;">
+              <li><strong>CashApp (Preferred):</strong> @VowerInc</li>
+              <li><strong>PayPal:</strong> <a href="https://paypal.me/rejoicemjones" target="_blank" style="color:#48006D; text-decoration:none;">paypal.me/rejoicemjones</a> <em>(Please pay 2.99% fee $44.85 - Paypal fee)</em></li>
+              <li><strong>Venmo:</strong> @Thevowerinc <em>(Please pay 1.75% fee - $26.25)</em></li>
+              <li><strong>Credit Card Payments Accepted</strong> (Through PayPal or Venmo Invoice)</li>
+            </ol>
+
+            <p style="font-size:16px; margin-top:20px; padding:15px; background:#fff9e6; border-radius:8px; border-left:4px solid #E4BE20;"><strong>💰 *Payment Plans Available</strong></p>
+
+            <div style="text-align:center; margin-top:25px; padding:20px; background:#f0f8ff; border-radius:8px;">
+              <p style="font-size:18px; font-weight:bold; color:#48006D; margin-bottom:10px;">⚡ Complete payment to secure your spot</p>
+            </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- AFTER PAYMENT -->
+  <tr>
+    <td class="mobile-padding" style="padding: 25px; background-color:#f0f8ff;">
+      <h2 style="color:#48006D; font-size:20px; margin-bottom:20px;">📦 After Payment You Will Receive:</h2>
+      
+      <ul style="font-size:15px; line-height:2; padding-left:20px;">
+        <li>✅ Pre-learning & Course Study Materials</li>
+        <li>✅ Complete Curriculum & Schedule</li>
+        <li>✅ Exclusive Job Placement Group Access</li>
+        <li>✅ Office Hours & Advisor Hours</li>
+        <li>✅ Certification Voucher & Support: SAP Certified Associate - Implementation Consultant - SAP S/4HANA Cloud Public Edition</li>
+        <li>✅ Immediate SAP Student Learning Access: Live sessions, practice system, and global SAP community to start exploring and networking with experts, employers, and more</li>
+      </ul>
+    </td>
+  </tr>
+
+  <!-- CLOSING -->
+  <tr>
+    <td class="mobile-padding" style="padding: 30px 25px; text-align:center;">
+      <p style="font-size:18px; font-weight:bold; color:#48006D; margin-bottom:15px;">We're excited to welcome you to the Vower Community! 🎉</p>
+      <p style="font-size:16px; color:#666; margin-bottom:20px;">Looking forward to supporting your career journey and seeing you succeed!</p>
+      
+      <div style="background:#fff9e6; padding:20px; border-radius:10px; margin-top:25px;">
+        <p style="font-size:14px; color:#666; margin:0;"><strong>Vower's First Graduating Class with Etosha Thurman</strong><br>SAP Chief Marketing Officer, Finance & Spend Management</p>
+      </div>
+    </td>
+  </tr>
+
+</table>
+
+<!-- FOOTER -->
+<table width="100%" cellpadding="20" cellspacing="0" border="0" style="background-color:#48006D; color:#ffffff;">
+  <tr>
+    <td style="text-align: center;">
+      <p style="font-size:16px; font-weight:bold; margin-bottom:10px;">Rejoice Jones | Founder, Vower</p>
+      <p style="font-size:14px; margin-bottom:15px;"><em>Service deserves a louder applause.</em></p>
+      
+      <div style="margin-bottom:15px;">
+        <a href="[INSERT_TWITTER_LINK]" target="_blank" style="color:#25BEBD; text-decoration:none; margin:0 10px;">Twitter</a> |
+        <a href="[INSERT_LINKEDIN_LINK]" target="_blank" style="color:#25BEBD; text-decoration:none; margin:0 10px;">LinkedIn</a> |
+        <a href="[INSERT_YOUTUBE_LINK]" target="_blank" style="color:#25BEBD; text-decoration:none; margin:0 10px;">YouTube</a>
+      </div>
+      
+      <p style="font-size:14px; margin-bottom:10px;">🌐 <a href="https://www.vower.io" target="_blank" style="color:#25BEBD; text-decoration:none;">www.vower.io</a></p>
+      <p style="font-size:12px; color:#cccccc; margin-top:20px;">© 2025 Vower, Inc. | <a href="[UNSUBSCRIBE]" style="color:#25BEBD; text-decoration:none;">Unsubscribe</a></p>
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>
